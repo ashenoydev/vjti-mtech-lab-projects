@@ -1,0 +1,32 @@
+# Trained model weights & large checkpoints
+checkpoints/
+*.pth
+*.pt
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.ckpt*
+ckpt-*
+*.data-00000-of-00001
+*.index
+
+# Local notebook outputs & caches
+outputs/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+
+# Environment & secrets
+.env
+.venv/
+venv/
+*.key
+*.pem
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

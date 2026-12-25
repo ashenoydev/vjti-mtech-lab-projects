@@ -1,0 +1,36 @@
+# Core Scientific & Data
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+tabulate
+tqdm
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+
+# Deep Learning & Vision
+torch
+torchvision
+tensorflow
+timm
+ultralytics
+opencv-python
+pillow
+
+# NLP & Audio
+transformers
+datasets
+accelerate
+nltk
+gensim
+librosa
+faster-whisper
+
+# Dataset Downloaders
+kagglehub

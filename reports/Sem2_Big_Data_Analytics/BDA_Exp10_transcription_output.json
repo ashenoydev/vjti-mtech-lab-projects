@@ -1,0 +1,554 @@
+{
+  "transcript": "Thank you for calling Tech Haven support. My name is Alex. How can I assist you today? Hi Alex, I am really frustrated right now. My system just crashed completely and I think I lost all my files. I need to speak with a manager immediately. If this cannot be fixed, I want a full refund for my subscription. I apologize for the inconvenience. Let's see if we can recover your data before we process that refund or escalate to a manager. Thank you very much.",
+  "trigger_word_detected": "Yes",
+  "trigger_occurrences": [
+    {
+      "trigger_word": "frustrated",
+      "start": 7.76,
+      "end": 8.24
+    },
+    {
+      "trigger_word": "crashed",
+      "start": 10.38,
+      "end": 10.7
+    },
+    {
+      "trigger_word": "manager",
+      "start": 14.72,
+      "end": 15.04
+    },
+    {
+      "trigger_word": "refund",
+      "start": 18.78,
+      "end": 19.16
+    },
+    {
+      "trigger_word": "refund",
+      "start": 26.22,
+      "end": 26.6
+    },
+    {
+      "trigger_word": "manager",
+      "start": 27.82,
+      "end": 28.16
+    }
+  ],
+  "word_details": [
+    {
+      "word": "Thank",
+      "start": 0.0,
+      "end": 0.68,
+      "confidence": 0.90966796875
+    },
+    {
+      "word": "you",
+      "start": 0.68,
+      "end": 0.82,
+      "confidence": 0.99365234375
+    },
+    {
+      "word": "for",
+      "start": 0.82,
+      "end": 0.92,
+      "confidence": 0.99755859375
+    },
+    {
+      "word": "calling",
+      "start": 0.92,
+      "end": 1.2,
+      "confidence": 0.99267578125
+    },
+    {
+      "word": "Tech",
+      "start": 1.2,
+      "end": 1.52,
+      "confidence": 0.60888671875
+    },
+    {
+      "word": "Haven",
+      "start": 1.52,
+      "end": 1.78,
+      "confidence": 0.513671875
+    },
+    {
+      "word": "support.",
+      "start": 1.78,
+      "end": 2.16,
+      "confidence": 0.43310546875
+    },
+    {
+      "word": "My",
+      "start": 2.7,
+      "end": 2.78,
+      "confidence": 0.9892578125
+    },
+    {
+      "word": "name",
+      "start": 2.78,
+      "end": 2.94,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "is",
+      "start": 2.94,
+      "end": 3.12,
+      "confidence": 0.9970703125
+    },
+    {
+      "word": "Alex.",
+      "start": 3.12,
+      "end": 3.3,
+      "confidence": 0.97265625
+    },
+    {
+      "word": "How",
+      "start": 4.0,
+      "end": 4.12,
+      "confidence": 0.99365234375
+    },
+    {
+      "word": "can",
+      "start": 4.12,
+      "end": 4.24,
+      "confidence": 0.99609375
+    },
+    {
+      "word": "I",
+      "start": 4.24,
+      "end": 4.34,
+      "confidence": 0.994140625
+    },
+    {
+      "word": "assist",
+      "start": 4.34,
+      "end": 4.54,
+      "confidence": 0.99755859375
+    },
+    {
+      "word": "you",
+      "start": 4.54,
+      "end": 4.76,
+      "confidence": 0.9921875
+    },
+    {
+      "word": "today?",
+      "start": 4.76,
+      "end": 5.0,
+      "confidence": 0.994140625
+    },
+    {
+      "word": "Hi",
+      "start": 6.02,
+      "end": 6.32,
+      "confidence": 0.9697265625
+    },
+    {
+      "word": "Alex,",
+      "start": 6.32,
+      "end": 6.58,
+      "confidence": 0.63330078125
+    },
+    {
+      "word": "I",
+      "start": 7.12,
+      "end": 7.34,
+      "confidence": 0.9951171875
+    },
+    {
+      "word": "am",
+      "start": 7.34,
+      "end": 7.48,
+      "confidence": 0.978515625
+    },
+    {
+      "word": "really",
+      "start": 7.48,
+      "end": 7.76,
+      "confidence": 0.99462890625
+    },
+    {
+      "word": "frustrated",
+      "start": 7.76,
+      "end": 8.24,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "right",
+      "start": 8.24,
+      "end": 8.5,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "now.",
+      "start": 8.5,
+      "end": 8.74,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "My",
+      "start": 9.52,
+      "end": 9.72,
+      "confidence": 0.9921875
+    },
+    {
+      "word": "system",
+      "start": 9.72,
+      "end": 10.1,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "just",
+      "start": 10.1,
+      "end": 10.38,
+      "confidence": 0.9912109375
+    },
+    {
+      "word": "crashed",
+      "start": 10.38,
+      "end": 10.7,
+      "confidence": 0.99072265625
+    },
+    {
+      "word": "completely",
+      "start": 10.7,
+      "end": 11.28,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "and",
+      "start": 11.28,
+      "end": 11.72,
+      "confidence": 0.66455078125
+    },
+    {
+      "word": "I",
+      "start": 11.72,
+      "end": 11.82,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "think",
+      "start": 11.82,
+      "end": 11.98,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "I",
+      "start": 11.98,
+      "end": 12.1,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "lost",
+      "start": 12.1,
+      "end": 12.3,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "all",
+      "start": 12.3,
+      "end": 12.62,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "my",
+      "start": 12.62,
+      "end": 12.78,
+      "confidence": 0.98388671875
+    },
+    {
+      "word": "files.",
+      "start": 12.78,
+      "end": 13.14,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "I",
+      "start": 13.8,
+      "end": 14.02,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "need",
+      "start": 14.02,
+      "end": 14.14,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "to",
+      "start": 14.14,
+      "end": 14.26,
+      "confidence": 0.99951171875
+    },
+    {
+      "word": "speak",
+      "start": 14.26,
+      "end": 14.46,
+      "confidence": 0.99755859375
+    },
+    {
+      "word": "with",
+      "start": 14.46,
+      "end": 14.64,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "a",
+      "start": 14.64,
+      "end": 14.72,
+      "confidence": 0.94140625
+    },
+    {
+      "word": "manager",
+      "start": 14.72,
+      "end": 15.04,
+      "confidence": 0.97607421875
+    },
+    {
+      "word": "immediately.",
+      "start": 15.04,
+      "end": 15.62,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "If",
+      "start": 16.34,
+      "end": 16.66,
+      "confidence": 0.99365234375
+    },
+    {
+      "word": "this",
+      "start": 16.66,
+      "end": 16.86,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "cannot",
+      "start": 16.86,
+      "end": 17.1,
+      "confidence": 0.9697265625
+    },
+    {
+      "word": "be",
+      "start": 17.1,
+      "end": 17.32,
+      "confidence": 0.99951171875
+    },
+    {
+      "word": "fixed,",
+      "start": 17.32,
+      "end": 17.68,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "I",
+      "start": 18.0,
+      "end": 18.24,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "want",
+      "start": 18.24,
+      "end": 18.4,
+      "confidence": 0.99609375
+    },
+    {
+      "word": "a",
+      "start": 18.4,
+      "end": 18.52,
+      "confidence": 0.9921875
+    },
+    {
+      "word": "full",
+      "start": 18.52,
+      "end": 18.78,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "refund",
+      "start": 18.78,
+      "end": 19.16,
+      "confidence": 0.99267578125
+    },
+    {
+      "word": "for",
+      "start": 19.16,
+      "end": 19.38,
+      "confidence": 0.98974609375
+    },
+    {
+      "word": "my",
+      "start": 19.38,
+      "end": 19.52,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "subscription.",
+      "start": 19.52,
+      "end": 20.02,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "I",
+      "start": 20.84,
+      "end": 21.06,
+      "confidence": 0.998046875
+    },
+    {
+      "word": "apologize",
+      "start": 21.06,
+      "end": 21.5,
+      "confidence": 0.99072265625
+    },
+    {
+      "word": "for",
+      "start": 21.5,
+      "end": 21.76,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "the",
+      "start": 21.76,
+      "end": 21.88,
+      "confidence": 0.99609375
+    },
+    {
+      "word": "inconvenience.",
+      "start": 21.88,
+      "end": 22.52,
+      "confidence": 0.999267578125
+    },
+    {
+      "word": "Let's",
+      "start": 23.22,
+      "end": 23.48,
+      "confidence": 0.995849609375
+    },
+    {
+      "word": "see",
+      "start": 23.48,
+      "end": 23.66,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "if",
+      "start": 23.66,
+      "end": 23.8,
+      "confidence": 0.9970703125
+    },
+    {
+      "word": "we",
+      "start": 23.8,
+      "end": 23.9,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "can",
+      "start": 23.9,
+      "end": 24.04,
+      "confidence": 0.99658203125
+    },
+    {
+      "word": "recover",
+      "start": 24.04,
+      "end": 24.38,
+      "confidence": 0.98779296875
+    },
+    {
+      "word": "your",
+      "start": 24.38,
+      "end": 24.6,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "data",
+      "start": 24.6,
+      "end": 24.9,
+      "confidence": 0.99951171875
+    },
+    {
+      "word": "before",
+      "start": 24.9,
+      "end": 25.38,
+      "confidence": 0.98779296875
+    },
+    {
+      "word": "we",
+      "start": 25.38,
+      "end": 25.58,
+      "confidence": 0.9990234375
+    },
+    {
+      "word": "process",
+      "start": 25.58,
+      "end": 25.96,
+      "confidence": 0.9921875
+    },
+    {
+      "word": "that",
+      "start": 25.96,
+      "end": 26.22,
+      "confidence": 0.99560546875
+    },
+    {
+      "word": "refund",
+      "start": 26.22,
+      "end": 26.6,
+      "confidence": 0.99755859375
+    },
+    {
+      "word": "or",
+      "start": 26.6,
+      "end": 27.14,
+      "confidence": 0.90869140625
+    },
+    {
+      "word": "escalate",
+      "start": 27.14,
+      "end": 27.58,
+      "confidence": 0.993408203125
+    },
+    {
+      "word": "to",
+      "start": 27.58,
+      "end": 27.74,
+      "confidence": 0.99853515625
+    },
+    {
+      "word": "a",
+      "start": 27.74,
+      "end": 27.82,
+      "confidence": 0.99755859375
+    },
+    {
+      "word": "manager.",
+      "start": 27.82,
+      "end": 28.16,
+      "confidence": 0.9921875
+    },
+    {
+      "word": "Thank",
+      "start": 28.16,
+      "end": 28.16,
+      "confidence": 0.0165557861328125
+    },
+    {
+      "word": "you",
+      "start": 28.16,
+      "end": 28.2,
+      "confidence": 0.9609375
+    },
+    {
+      "word": "very",
+      "start": 28.2,
+      "end": 28.26,
+      "confidence": 0.04217529296875
+    },
+    {
+      "word": "much.",
+      "start": 28.26,
+      "end": 28.44,
+      "confidence": 0.98486328125
+    }
+  ]
+}
